@@ -27,7 +27,7 @@ build-backend = "poetry.core.masonry.api"
 
 # --- DEVELOPMENT DEPENDENCIES ---
 [tool.poetry.group.dev.dependencies]
-pytest = "^8.0.0"
+pytest = "^9.0.3"
 pytest-cov = "^4.1.0"
 black = "^24.0.0"
 isort = "^5.13.0"
